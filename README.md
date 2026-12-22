@@ -5,6 +5,7 @@ Aplicació web progressiva (**PWA**, mòbil i ordinador), **100% gratuïta i sen
 - **Idioma:** 100% en català (interfície i tots els continguts generats).
 - **Enfocament:** Humor blanc, quotidià i altament compartible per a públic adult i sènior (+55) de Terrassa i voltants, amb benestar estrictament laic i basat en evidència científica.
 - **Arquitectura de cost zero:** GitHub Pages (frontend sense compilació) + Gemini API gratuïta (Google AI Studio) + Google Sheets via Google Apps Script (base de dades sincronitzada entre mòbil i ordinador).
+- **Manual d'usuari complet:** Disponible integrat dins l'app (apartat *Manual d'ús*) i també a [`MANUAL.md`](./MANUAL.md).
 
 ---
 

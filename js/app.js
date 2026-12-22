@@ -12,6 +12,7 @@ import { renderConfigView } from './views/configView.js';
 import { renderDashboardView } from './views/dashboardView.js';
 import { renderEstudiView } from './views/estudiView.js';
 import { renderIdeesView } from './views/ideesView.js';
+import { renderManualView } from './views/manualView.js';
 import { renderRadarView } from './views/radarView.js';
 
 const ROUTES = [
@@ -22,6 +23,7 @@ const ROUTES = [
   { id: 'calendari', label: 'Calendari Editorial', short: 'Calendari', icon: '▦', render: renderCalendariView },
   { id: 'analitica', label: 'Analítica i Guanyadors', short: 'Analítica', icon: '▲', render: renderAnaliticaView },
   { id: 'cervell', label: 'Cervell Estratègic', short: 'Cervell', icon: '◈', render: renderCervellView },
+  { id: 'manual', label: 'Manual d\'ús', short: 'Manual', icon: '▤', render: renderManualView },
   { id: 'config', label: 'Configuració', short: 'Config', icon: '⚙', render: renderConfigView }
 ];
 
@@ -40,7 +42,7 @@ function renderNavigation() {
   `).join('');
 
   const mobileNav = document.getElementById('mobile-nav');
-  mobileNav.innerHTML = ROUTES.filter((r) => r.id !== 'config').map((r) => `
+  mobileNav.innerHTML = ROUTES.filter((r) => r.id !== 'config' && r.id !== 'manual').map((r) => `
     <button type="button" class="mob-nav-btn ${store.activeRoute === r.id ? 'active' : ''}" data-route="${r.id}">
       <span class="mob-nav-icon" aria-hidden="true">${r.icon}</span>
       <span>${r.short}</span>
