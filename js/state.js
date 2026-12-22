@@ -6,6 +6,7 @@
 import {
   ALLOWED_TRANSITIONS,
   DEFAULT_SETTINGS,
+  DEPRECATED_GEMINI_MODELS,
   STORAGE_KEYS,
   generateIdeaId,
   todayISO
@@ -39,9 +40,14 @@ function saveJson(key, value) {
 class AppStore {
   constructor() {
     const savedSettings = loadJson(STORAGE_KEYS.SETTINGS, {});
+    const migratedModel = DEPRECATED_GEMINI_MODELS.includes(savedSettings.geminiModel)
+      ? DEFAULT_SETTINGS.geminiModel
+      : (savedSettings.geminiModel || DEFAULT_SETTINGS.geminiModel);
+
     this.settings = {
       ...DEFAULT_SETTINGS,
       ...savedSettings,
+      geminiModel: migratedModel,
       canvaTemplates: {
         ...DEFAULT_SETTINGS.canvaTemplates,
         ...(savedSettings.canvaTemplates || {})

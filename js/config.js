@@ -81,9 +81,15 @@ export const STATE_META = {
 export const FORMATS = ['Reel', 'Carrusel', 'Story', 'Post'];
 
 export const GEMINI_MODELS = [
-  { id: 'gemini-2.5-flash', label: 'Gemini 2.5 Flash (Recomanat · Gratuït)' },
-  { id: 'gemini-2.5-flash-lite', label: 'Gemini 2.5 Flash-Lite (Molt ràpid · Gratuït)' },
-  { id: 'gemini-2.0-flash', label: 'Gemini 2.0 Flash (Alternativa)' }
+  { id: 'gemini-3.5-flash-lite', label: 'Gemini 3.5 Flash-Lite (Recomanat · Gratuït)' },
+  { id: 'gemini-3.5-flash', label: 'Gemini 3.5 Flash (Equilibrat)' },
+  { id: 'gemini-3.6-flash', label: 'Gemini 3.6 Flash (Última versió)' }
+];
+
+export const DEPRECATED_GEMINI_MODELS = [
+  'gemini-2.5-flash',
+  'gemini-2.5-flash-lite',
+  'gemini-2.0-flash'
 ];
 
 export const STORAGE_KEYS = {
@@ -94,7 +100,7 @@ export const STORAGE_KEYS = {
 
 export const DEFAULT_SETTINGS = {
   geminiApiKey: '',
-  geminiModel: 'gemini-2.5-flash',
+  geminiModel: 'gemini-3.5-flash-lite',
   customGeminiModel: '',
   gasUrl: '',
   gasToken: '',

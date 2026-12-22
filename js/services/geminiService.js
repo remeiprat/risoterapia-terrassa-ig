@@ -6,13 +6,18 @@
  *  - Visió multimodal per llegir captures d'Instagram Insights
  */
 
-import { BRAND, buildPermanentSystemPrompt, todayISO } from '../config.js';
+import { BRAND, DEPRECATED_GEMINI_MODELS, buildPermanentSystemPrompt, todayISO } from '../config.js';
 
 const API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
 
 function getActiveModel(settings) {
   const custom = (settings.customGeminiModel || '').trim();
-  return custom || settings.geminiModel || 'gemini-2.5-flash';
+  if (custom) return custom;
+  const chosen = (settings.geminiModel || '').trim();
+  if (!chosen || DEPRECATED_GEMINI_MODELS.includes(chosen)) {
+    return 'gemini-3.5-flash-lite';
+  }
+  return chosen;
 }
 
 function assertApiKey(settings) {
