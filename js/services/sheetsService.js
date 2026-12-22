@@ -66,6 +66,7 @@ async function gasGet(settings, params = {}) {
       url.searchParams.set(k, String(v));
     }
   });
+  url.searchParams.set('_ts', String(Date.now()));
   if (settings?.gasToken) {
     url.searchParams.set('token', settings.gasToken.trim());
   }
@@ -74,8 +75,7 @@ async function gasGet(settings, params = {}) {
   try {
     res = await fetch(url.toString(), {
       method: 'GET',
-      redirect: 'follow',
-      cache: 'no-store'
+      redirect: 'follow'
     });
   } catch (_) {
     throw new Error('Connexió bloquejada per Google (CORS). Revisa a Apps Script que el desplegament tingui "Qui té accés: Qualsevol persona", estigui publicat amb "Nova versió" i l\'URL acabi en /exec.');
