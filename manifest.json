@@ -1,0 +1,20 @@
+{
+  "name": "Direcció Editorial · @risoterapia.terrassa",
+  "short_name": "Risoteràpia IG",
+  "description": "Director de Màrqueting Digital per fer créixer orgànicament @risoterapia.terrassa amb humor blanc, rigor científic i dades reals.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF6F0",
+  "theme_color": "#0F5C5C",
+  "lang": "ca",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

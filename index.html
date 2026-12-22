@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F5C5C" />
+  <meta name="description" content="Director de Màrqueting Digital per a @risoterapia.terrassa. Creixement 100% orgànic en català, humor blanc, rigor científic i gestió editorial." />
+  <title>Direcció Editorial · @risoterapia.terrassa</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="mobile-topbar">
+    <div style="display:flex;align-items:center;gap:0.6rem;">
+      <img src="./assets/icon.svg" alt="Risoteràpia Terrassa" style="width:34px;height:34px;border-radius:8px;" />
+      <div>
+        <div class="brand-title" style="font-size:0.95rem;">@risoterapia.terrassa</div>
+        <div class="brand-sub" id="mobile-sync-label">Mode local</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:0.4rem;">
+      <button type="button" class="btn btn-secondary btn-sm" id="mobile-sync-btn" title="Sincronitzar amb Google Sheets">↻</button>
+      <button type="button" class="btn btn-secondary btn-sm" data-route="config" title="Configuració">⚙</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegació principal">
+      <div class="brand-box">
+        <img src="./assets/icon.svg" alt="Risoteràpia Terrassa" class="brand-logo" />
+        <div>
+          <div class="brand-title">@risoterapia.terrassa</div>
+          <div class="brand-sub">Direcció Editorial Orgànica</div>
+        </div>
+      </div>
+
+      <div class="sync-chip" id="desktop-sync-chip">
+        <span><i class="sync-dot local"></i>Mode local</span>
+        <button type="button" class="btn btn-ghost btn-sm" id="desktop-sync-btn" style="padding:0.2rem 0.55rem;">↻</button>
+      </div>
+
+      <nav class="nav-list" id="desktop-nav"></nav>
+
+      <div class="small muted" style="padding:0.5rem;border-top:1px solid var(--border);">
+        100% orgànic · Humor blanc · Rigor científic · Aprovació humana obligatòria.
+      </div>
+    </aside>
+
+    <main class="main-content" id="app-main" tabindex="-1"></main>
+  </div>
+
+  <nav class="mobile-bottomnav" id="mobile-nav" aria-label="Navegació mòbil"></nav>
+
+  <div id="modal-root"></div>
+  <div id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

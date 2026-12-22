@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Risoteràpia Terrassa">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F5C5C"/>
+      <stop offset="100%" stop-color="#177A74"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6B93B"/>
+      <stop offset="100%" stop-color="#E58E26"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="246" r="154" fill="#FAF6F0"/>
+  <circle cx="256" cy="246" r="134" fill="url(#sun)" opacity="0.22"/>
+  <!-- Ulls somrients -->
+  <path d="M174 218 Q200 186 226 218" fill="none" stroke="#0F5C5C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M286 218 Q312 186 338 218" fill="none" stroke="#0F5C5C" stroke-width="18" stroke-linecap="round"/>
+  <!-- Somriure franc i càlid -->
+  <path d="M166 266 Q256 364 346 266" fill="none" stroke="#C85A32" stroke-width="22" stroke-linecap="round"/>
+  <!-- Galetes de calidesa -->
+  <circle cx="152" cy="258" r="16" fill="#E58E26" opacity="0.45"/>
+  <circle cx="360" cy="258" r="16" fill="#E58E26" opacity="0.45"/>
+  <!-- Etiqueta Terrassa -->
+  <rect x="132" y="408" width="248" height="44" rx="22" fill="#FAF6F0" opacity="0.95"/>
+  <text x="256" y="438" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="24" fill="#0F5C5C" letter-spacing="1.5">TERRASSA</text>
+</svg>
