@@ -1,4 +1,4 @@
-const CACHE_NAME = 'risoterapia-terrassa-v5';
+const CACHE_NAME = 'risoterapia-terrassa-v6';
 
 const STATIC_ASSETS = [
   './',

@@ -120,6 +120,14 @@ export async function callGemini({
   const payload = await res.json().catch(() => ({}));
   if (!res.ok) {
     const apiMsg = payload?.error?.message || `Error HTTP ${res.status}`;
+    const isQuota = res.status === 429 || /quota|billing|resource_exhausted/i.test(apiMsg);
+    if (useSearchGrounding && isQuota) {
+      const err = new Error(
+        'Google Search Grounding no està inclòs a la capa gratuïta de Google AI Studio (requereix facturació activa). La resta de mòduls (Laboratori d\'Idees, Estudi, Calendari, Visió i Cervell) continuen funcionant 100% gratis! Mentrestant, pots afegir tendències reals manualment des d\'aquesta mateixa pantalla.'
+      );
+      err.code = 'GROUNDING_QUOTA';
+      throw err;
+    }
     throw new Error(`Gemini API: ${apiMsg}`);
   }
 
